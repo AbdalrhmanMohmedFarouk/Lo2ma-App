@@ -4,11 +4,20 @@ abstract class AppSizes {
   static double h8= 8.h;
   static double h10= 10.h;
   static double h12= 12.h;
+  static double h14= 14.h;
+  static double h16= 16.h;
+  static double h17= 17.h;
   static double h18= 18.h;
   static double h20= 20.h;
+  static double h28= 28.h;
   static double h30= 30.h;
   static double h40= 40.h;
+  static double h42= 42.h;
+  static double h50= 50.h;
+  static double h60= 60.h;
   static double h100= 100.h;
+  static double h122= 122.h;
+  static double h225= 225.h;
   static double h280= 280.h;
   static double h300= 300.h;
   static double h360= 360.h;
@@ -16,12 +25,22 @@ abstract class AppSizes {
 
 
   static double w1= 1.w;
+  static double w4= 4.w;
+  static double w16= 16.w;
+  static double w25= 25.w;
+  static double w28= 28.w;
   static double w45= 45.w;
+  static double w60= 60.w;
+  static double w75= 75.w;
+  static double w120= 120.w;
+  static double w185= 185.w;
 
 
 
   static double f1= 1.sp;
+  static double f16= 16.sp;
   static double f18= 18.sp;
+  static double f50= 50.sp;
   static double f60= 60.sp;
 
 
@@ -33,7 +52,11 @@ abstract class AppSizes {
   static double r12=12.r;
   static double r15=15.r;
   static double r16=16.r;
+  static double r19=19.r;
+  static double r20=20.r;
   static double r22=22.r;
   static double r26=26.r;
+  static double r28=28.r;
   static double r30=30.r;
+  static double r90=90.r;
 }

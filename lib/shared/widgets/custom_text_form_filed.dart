@@ -1,4 +1,4 @@
-import 'package:api/core/constans/app_colors.dart';
+import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
 import 'package:flutter/material.dart';
 
@@ -52,7 +52,7 @@ class _CustomTextFormFiledState extends State<CustomTextFormFiled> {
         if(v==null || v.isEmpty){
           return "Please Cheek Your ${widget.hintText}";
         }
-        null;
+        return null;
       },
       decoration: InputDecoration(
         prefixIcon: widget.prefixIcon,

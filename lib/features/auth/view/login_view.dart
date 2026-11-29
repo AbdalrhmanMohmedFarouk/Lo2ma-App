@@ -1,4 +1,4 @@
-import 'package:api/core/constans/app_colors.dart';
+import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
 import 'package:api/features/auth/widgets/custom_elevated_button.dart';
 import 'package:api/shared/widgets/custom_text.dart';
@@ -56,7 +56,7 @@ class LoginView extends StatelessWidget {
                       SizedBox(height: AppSizes.h30),
                       CustomElevatedButton(text: "Login",onPressed: (){
                         if(formKey.currentState!.validate()){
-                          print('done login');
+
                         }
                       },)
                     ],

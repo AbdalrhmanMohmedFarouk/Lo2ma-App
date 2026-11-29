@@ -1,4 +1,4 @@
-import 'package:api/core/constans/app_colors.dart';
+import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
 import 'package:flutter/material.dart';
 

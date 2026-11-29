@@ -1,4 +1,4 @@
-import 'package:api/core/constans/app_colors.dart';
+import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
 import 'package:api/features/cart/view/cart_view.dart';
 import 'package:api/features/home/view/home_view.dart';
@@ -6,10 +6,9 @@ import 'package:api/features/orderHistory/view/order_history.dart';
 import 'package:api/features/profile/view/profile_view.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 
 class Root extends StatefulWidget {
-  Root({super.key});
+  const Root({super.key});
 
   @override
   State<Root> createState() => _RootState();
@@ -30,7 +29,7 @@ class _RootState extends State<Root> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: PageView(controller: PageController(), children: _screen),
+      body: PageView(controller: PageController(), physics: NeverScrollableScrollPhysics(),children: _screen,),
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
           color: AppColors.primary,

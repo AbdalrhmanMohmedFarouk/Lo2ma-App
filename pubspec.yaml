@@ -81,6 +81,16 @@ flutter:
        fonts:
          - asset: assets/fonts/LuckiestGuy.ttf
          #- asset: fonts/Schyler-Italic.ttf
+         #  style: italic-
+     - family: Poppins
+       fonts:
+         - asset: assets/fonts/Poppins-Medium.ttf
+         #- asset: fonts/Schyler-Italic.ttf
+         #  style: italic
+     - family: Roboto
+       fonts:
+         - asset: assets/fonts/Roboto-Medium.ttf
+         #- asset: fonts/Schyler-Italic.ttf
          #  style: italic
   #   - family: Trajan Pro
   #     fonts:
