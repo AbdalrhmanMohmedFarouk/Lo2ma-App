@@ -1,6 +1,8 @@
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 abstract class AppSizes {
+  static double h1= 1.h;
+  static double h5= 5.h;
   static double h8= 8.h;
   static double h10= 10.h;
   static double h12= 12.h;
@@ -26,6 +28,7 @@ abstract class AppSizes {
 
   static double w1= 1.w;
   static double w4= 4.w;
+  static double w15= 15.w;
   static double w16= 16.w;
   static double w25= 25.w;
   static double w28= 28.w;
@@ -33,6 +36,7 @@ abstract class AppSizes {
   static double w60= 60.w;
   static double w75= 75.w;
   static double w120= 120.w;
+  static double w170= 170.w;
   static double w185= 185.w;
 
 

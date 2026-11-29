@@ -1,4 +1,6 @@
+import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class CustomCard extends StatelessWidget {
@@ -19,7 +21,7 @@ class CustomCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return SizedBox(
       width: AppSizes.w185,
-      height: AppSizes.h225,
+      // height: AppSizes.h225,
       child: Card(
         color: Colors.white,
         shadowColor: Colors.grey,
@@ -31,8 +33,7 @@ class CustomCard extends StatelessWidget {
               Center(
                 child: Image.asset(
                   image,
-                  width: AppSizes.w120,
-                  height: AppSizes.h122,
+                  width: AppSizes.w170,
                 ),
               ),
               Padding(
@@ -72,6 +73,8 @@ class CustomCard extends StatelessWidget {
                             color: Color(0xFF3C2F2F),
                           ),
                         ),
+                        Spacer(),
+                        Icon(CupertinoIcons.heart,color: AppColors.primary,),
                       ],
                     ),
                   ],
