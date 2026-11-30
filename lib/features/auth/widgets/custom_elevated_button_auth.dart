@@ -2,8 +2,8 @@ import 'package:api/core/utils/app_sizes.dart';
 import 'package:flutter/material.dart';
 
 
-class CustomElevatedButton extends StatelessWidget {
-  const CustomElevatedButton({super.key, required this.text, this.onPressed});
+class CustomElevatedButtonAuth extends StatelessWidget {
+  const CustomElevatedButtonAuth({super.key, required this.text, this.onPressed});
   final String text;
   final Function()? onPressed;
 

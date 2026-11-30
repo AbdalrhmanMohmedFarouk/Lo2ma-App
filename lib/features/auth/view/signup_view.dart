@@ -1,6 +1,6 @@
 import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
-import 'package:api/features/auth/widgets/custom_elevated_button.dart';
+import 'package:api/features/auth/widgets/custom_elevated_button_auth.dart';
 import 'package:api/shared/widgets/custom_text_form_filed.dart';
 import 'package:api/shared/widgets/hungry_text.dart';
 import 'package:flutter/material.dart';
@@ -66,7 +66,7 @@ class SignupView extends StatelessWidget {
                         suffixIcon: Icon(Icons.visibility_outlined),
                       ),
                       SizedBox(height: AppSizes.h30),
-                      CustomElevatedButton(text: "Sing Up",onPressed: (){
+                      CustomElevatedButtonAuth(text: "Sing Up",onPressed: (){
                         if(formKey.currentState!.validate()){
                         }
                       },)

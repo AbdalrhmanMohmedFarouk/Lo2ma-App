@@ -1,0 +1,39 @@
+import 'package:api/core/constants/app_colors.dart';
+import 'package:api/core/utils/app_sizes.dart';
+import 'package:flutter/material.dart';
+
+class CustomElevatedButton extends StatelessWidget {
+  const CustomElevatedButton({
+    super.key,
+    required this.text,
+    required this.width,
+    required this.height,
+  });
+
+  final String text;
+  final double width;
+  final double height;
+
+  @override
+  Widget build(BuildContext context) {
+    return ElevatedButton(
+      style: ElevatedButton.styleFrom(
+        minimumSize: Size(width, height),
+        backgroundColor: AppColors.primary,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadiusGeometry.circular(AppSizes.r20),
+        ),
+      ),
+      onPressed: () {},
+      child: Text(
+        "Add To Cart",
+        style: TextStyle(
+          fontFamily: "Roboto",
+          fontSize: AppSizes.f18,
+          fontWeight: FontWeight.w600,
+          color: Colors.white,
+        ),
+      ),
+    );
+  }
+}
