@@ -79,6 +79,7 @@ class _ProductDetailsViewState extends State<ProductDetailsView> {
                           text: "Add To Cart",
                           width: AppSizes.w200,
                           height: AppSizes.h70,
+                          onPressed: () {},
                         ),
                       ],
                     ),

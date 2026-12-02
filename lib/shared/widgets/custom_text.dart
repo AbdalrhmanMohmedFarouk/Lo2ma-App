@@ -19,7 +19,6 @@ class CustomText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Text(
-
       text,
       style: TextStyle(fontFamily:fontFamily ,fontSize: size.sp, fontWeight: weight, color: color),
     );

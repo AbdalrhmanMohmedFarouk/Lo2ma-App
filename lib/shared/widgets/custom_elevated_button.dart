@@ -8,11 +8,13 @@ class CustomElevatedButton extends StatelessWidget {
     required this.text,
     required this.width,
     required this.height,
+    required this.onPressed,
   });
 
   final String text;
   final double width;
   final double height;
+  final VoidCallback onPressed;
 
   @override
   Widget build(BuildContext context) {
@@ -24,9 +26,9 @@ class CustomElevatedButton extends StatelessWidget {
           borderRadius: BorderRadiusGeometry.circular(AppSizes.r20),
         ),
       ),
-      onPressed: () {},
+      onPressed: onPressed,
       child: Text(
-        "Add To Cart",
+        text,
         style: TextStyle(
           fontFamily: "Roboto",
           fontSize: AppSizes.f18,
