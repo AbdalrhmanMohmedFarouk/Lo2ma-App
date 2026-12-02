@@ -1,6 +1,4 @@
-import 'package:api/core/constants/app_colors.dart';
 import 'package:api/core/utils/app_sizes.dart';
-import 'package:api/features/auth/widgets/custom_elevated_button_auth.dart';
 import 'package:api/shared/widgets/custom_elevated_button.dart';
 import 'package:api/shared/widgets/price.dart';
 import 'package:api/features/product/widgets/spicy_slider.dart';
@@ -42,7 +40,6 @@ class _ProductDetailsViewState extends State<ProductDetailsView> {
                         onChange: (double value) {
                           setState(() {
                             sliderValue = value;
-                            print(value);
                           });
                         },
                       ),

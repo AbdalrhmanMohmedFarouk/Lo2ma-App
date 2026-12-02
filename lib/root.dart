@@ -29,7 +29,11 @@ class _RootState extends State<Root> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: PageView(controller: PageController(), physics: NeverScrollableScrollPhysics(),children: _screen,),
+      body: PageView(
+        controller: pageController,
+        physics: NeverScrollableScrollPhysics(),
+        children: _screen,
+      ),
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
           color: AppColors.primary,
