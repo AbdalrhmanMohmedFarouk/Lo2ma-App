@@ -1,5 +1,7 @@
 import 'package:api/core/utils/app_sizes.dart';
 import 'package:api/features/cart/widgets/custom_card_details.dart';
+import 'package:api/features/cheekout/view/cheekout_view.dart';
+import 'package:api/features/orderHistory/view/order_history.dart';
 import 'package:api/shared/widgets/custom_elevated_button.dart';
 import 'package:api/shared/widgets/price.dart';
 import 'package:flutter/material.dart';
@@ -82,7 +84,16 @@ class _CartViewState extends State<CartView> {
                       text: "Checkout",
                       width: AppSizes.w200,
                       height: AppSizes.h70,
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (BuildContext context) {
+                              return CheekOutView();
+                            },
+                          ),
+                        );
+                      },
                     ),
                   ],
                 ),

@@ -16,6 +16,7 @@ abstract class AppSizes {
   static double h22= 22.h;
   static double h24= 24.h;
   static double h25= 25.h;
+  static double h26= 26.h;
   static double h28= 28.h;
   static double h30= 30.h;
   static double h35= 35.h;
@@ -27,7 +28,11 @@ abstract class AppSizes {
   static double h52= 52.h;
   static double h60= 60.h;
   static double h66= 66.h;
+  static double h67= 67.h;
   static double h70= 70.h;
+  static double h72= 72.h;
+  static double h80= 80.h;
+  static double h90= 90.h;
   static double h100= 100.h;
   static double h122= 122.h;
   static double h185= 185.h;
@@ -35,6 +40,7 @@ abstract class AppSizes {
   static double h280= 280.h;
   static double h300= 300.h;
   static double h360= 360.h;
+  static double h400= 400.h;
 
 
 
@@ -42,6 +48,7 @@ abstract class AppSizes {
   static double w4= 4.w;
   static double w6= 6.w;
   static double w7= 7.w;
+  static double w8= 8.w;
   static double w10= 10.w;
   static double w15= 15.w;
   static double w16= 16.w;
@@ -55,15 +62,21 @@ abstract class AppSizes {
   static double w55= 55.w;
   static double w60= 60.w;
   static double w70= 70.w;
+  static double w72= 72.w;
   static double w75= 75.w;
   static double w85= 85.w;
+  static double w90= 90.w;
   static double w100= 100.w;
   static double w120= 120.w;
+  static double w150= 150.w;
   static double w154= 154.w;
   static double w170= 170.w;
   static double w185= 185.w;
   static double w200= 200.w;
+  static double w209= 209.w;
   static double w218= 218.w;
+  static double w220= 220.w;
+  static double w340= 340.w;
   static double w386= 386.w;
 
 
@@ -74,6 +87,8 @@ abstract class AppSizes {
   static double f14= 14.sp;
   static double f16= 16.sp;
   static double f18= 18.sp;
+  static double f20= 20.sp;
+  static double f30= 30.sp;
   static double f32= 32.sp;
   static double f50= 50.sp;
   static double f60= 60.sp;
@@ -96,6 +111,8 @@ abstract class AppSizes {
   static double r26=26.r;
   static double r28=28.r;
   static double r30=30.r;
+  static double r36=36.r;
+  static double r60=60.r;
   static double r70=70.r;
   static double r90=90.r;
 }
