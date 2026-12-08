@@ -63,12 +63,12 @@ class CustomCardDetails extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      CustomIconButton(icon: Icons.remove, onPressed: () {}),
+                      CustomIconButton(icon: Icons.remove, onPressed: onSub),
                       Padding(
                         padding: EdgeInsets.symmetric(horizontal: AppSizes.w10),
                         child: Text(number?.toString() ?? "0"),
                       ),
-                      CustomIconButton(icon: Icons.add, onPressed: () {}),
+                      CustomIconButton(icon: Icons.add, onPressed: onAdd),
                     ],
                   ),
                   SizedBox(height: AppSizes.h42),

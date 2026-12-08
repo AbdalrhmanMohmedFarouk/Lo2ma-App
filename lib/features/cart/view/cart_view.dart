@@ -12,20 +12,25 @@ class CartView extends StatefulWidget {
 }
 
 class _CartViewState extends State<CartView> {
-  int count = 1;
+  int itemCount = 20;
+  late List<int> quantities;
 
-  void onAdd() {
+  @override
+  void initState() {
+    quantities = List.generate(20, (_) => 1);
+    super.initState();
+  }
+
+  void onAdd(int index) {
     setState(() {
-      count++;
+      quantities[index]++;
     });
   }
 
-  void onSub() {
+  void onSub(int index) {
     setState(() {
-      if (count < 0) {
-        return;
-      } else {
-        count--;
+      if (quantities[index] > 1) {
+        quantities[index]--;
       }
     });
   }
@@ -43,17 +48,17 @@ class _CartViewState extends State<CartView> {
             children: [
               Expanded(
                 child: ListView.builder(
-                  itemCount: 6,
+                  itemCount: quantities.length,
                   itemBuilder: (context, index) {
                     return Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: CustomCardDetails(
-                        number: count,
+                        number: quantities[index],
                         mealName: "Hamburger",
                         mealDetails: "Veggie Burger",
                         mealImage: "assets/images/test.png",
-                        onAdd: onAdd,
-                        onSub: onSub,
+                        onAdd: () => onAdd(index),
+                        onSub: () => onSub(index),
                       ),
                     );
                   },
@@ -62,17 +67,25 @@ class _CartViewState extends State<CartView> {
 
               SizedBox(height: AppSizes.h20),
 
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Price(price: "44"),
-                  CustomElevatedButton(
-                    text: "Checkout",
-                    width: AppSizes.w200,
-                    height: AppSizes.h70,
-                    onPressed: () {},
+              Container(
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.only(
+                    topLeft: Radius.circular(AppSizes.r30),
+                    topRight: Radius.circular(AppSizes.r30),
                   ),
-                ],
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Price(price: "44"),
+                    CustomElevatedButton(
+                      text: "Checkout",
+                      width: AppSizes.w200,
+                      height: AppSizes.h70,
+                      onPressed: () {},
+                    ),
+                  ],
+                ),
               ),
             ],
           ),
