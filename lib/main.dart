@@ -1,4 +1,4 @@
-import 'package:api/root.dart';
+import 'package:api/features/splash/view/splash_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: ThemeData(scaffoldBackgroundColor: Colors.white),
-        home: Root(),
+        home: SplashView(),
       ),
     );
   }
