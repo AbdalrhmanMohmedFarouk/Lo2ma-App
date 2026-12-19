@@ -37,7 +37,6 @@ class CustomRow extends StatelessWidget {
           ),
           Text(
             anotherText ??
-                "\$"
                     "$price",
             style: TextStyle(
               color: color ?? Color(0xFF7D7D7D),
