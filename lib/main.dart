@@ -1,3 +1,4 @@
+import 'package:api/features/auth/view/signup_view.dart';
 import 'package:api/features/splash/view/splash_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
@@ -9,14 +10,14 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  @override
+  @override 
   Widget build(BuildContext context) {
     return ScreenUtilPlusInit(
       designSize: const Size(430, 932),
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: ThemeData(scaffoldBackgroundColor: Colors.white),
-        home: SplashView(),
+        home: SignupView(),
       ),
     );
   }

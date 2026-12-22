@@ -3,16 +3,21 @@ import 'package:flutter/material.dart';
 
 
 class CustomElevatedButtonAuth extends StatelessWidget {
-  const CustomElevatedButtonAuth({super.key, required this.text, this.onPressed});
+  const CustomElevatedButtonAuth({super.key, required this.text, this.onPressed,  this.backColor=Colors.white,  this.frontColor=Colors.black});
   final String text;
   final Function()? onPressed;
+  final Color backColor;
+  final Color frontColor;
 
   @override
   Widget build(BuildContext context) {
     return ElevatedButton(
       style: ElevatedButton.styleFrom(
-        backgroundColor: Colors.white,
-        foregroundColor: Colors.black,
+        backgroundColor: backColor,
+        foregroundColor: frontColor,
+        side: BorderSide(
+          color: frontColor
+        ),
         minimumSize: Size(
           AppSizes.h360,
           AppSizes.w45,

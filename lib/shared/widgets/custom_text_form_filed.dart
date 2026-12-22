@@ -14,7 +14,6 @@ class CustomTextFormFiled extends StatefulWidget {
   });
 
   final TextEditingController controller;
-
   final String hintText;
   final String? labelText;
   final bool isPassword;
@@ -22,16 +21,18 @@ class CustomTextFormFiled extends StatefulWidget {
   final Icon? suffixIcon;
 
   @override
-  State<CustomTextFormFiled> createState() => _CustomTextFormFiledState();
+  State<CustomTextFormFiled> createState() =>
+      _CustomTextFormFiledState();
 }
 
-class _CustomTextFormFiledState extends State<CustomTextFormFiled> {
+class _CustomTextFormFiledState
+    extends State<CustomTextFormFiled> {
   late bool _obscureText;
 
   @override
   void initState() {
-    _obscureText = widget.isPassword;
     super.initState();
+    _obscureText = widget.isPassword;
   }
 
   void _toggle() {
@@ -47,39 +48,76 @@ class _CustomTextFormFiledState extends State<CustomTextFormFiled> {
       cursorHeight: 20,
       cursorColor: AppColors.primary,
       cursorErrorColor: AppColors.error,
-      obscureText: widget.isPassword,
+      obscureText: _obscureText,
+
+      style: const TextStyle(
+        color: Colors.black,
+      ),
+
       validator: (v) {
-        if(v==null || v.isEmpty){
-          return "Please Cheek Your ${widget.hintText}";
+        if (v == null || v.isEmpty) {
+          return "Please Check Your ${widget.hintText}";
         }
         return null;
       },
+
       decoration: InputDecoration(
         prefixIcon: widget.prefixIcon,
+
         suffixIcon: widget.isPassword
-            ? GestureDetector(onTap: _toggle, child: widget.suffixIcon)
+            ? GestureDetector(
+          onTap: _toggle,
+          child: widget.suffixIcon,
+        )
             : null,
-        label: Text(
-          widget.labelText ?? "",
+
+        label: widget.labelText != null
+            ? Text(
+          widget.labelText!,
           style: TextStyle(
             fontSize: AppSizes.r26,
             color: Colors.white,
             fontWeight: FontWeight.w300,
           ),
+        )
+            : null,
+
+        hintText: widget.hintText,
+
+        hintStyle: const TextStyle(
+          color: Colors.black,
+          fontSize: 14,
+          fontWeight: FontWeight.w400,
         ),
+
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppSizes.r12),
-          borderSide: BorderSide(color: Colors.white),
+          borderSide: const BorderSide(
+            color: Colors.white,
+          ),
         ),
+
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppSizes.r12),
-          borderSide: BorderSide(color: Colors.white),
+          borderSide: const BorderSide(
+            color: Colors.white,
+          ),
         ),
+
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppSizes.r12),
-          borderSide: BorderSide(color: Colors.red),
+          borderSide: const BorderSide(
+            color: Colors.red,
+          ),
         ),
-        hintText: widget.hintText,
+
+        focusedErrorBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(AppSizes.r12),
+          borderSide: const BorderSide(
+            color: Colors.red,
+          ),
+        ),
+
         filled: true,
         fillColor: Colors.white,
       ),
